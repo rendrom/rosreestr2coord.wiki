@@ -25,7 +25,8 @@
     2. скачайте по ссылке https://github.com/rendrom/rosreestr2coord/archive/master.zip;
         1. распакуйте архив;
         2. в консоли выполните переход к распакованной директории, например, `cd C:\Users\Rendrom\prj\rosreestr2coord\`;
-        3. выполните команду `python rosreestr2coord.py -h`
+        3. выполните команду `pip install -r requiremments.txt`;
+        3. выполните команду `python rosreestr2coord.py -h`;
         4. также можете выполнить глобальную установку командой `python setup.py install` и пользоваться как при первом варианте установки.
     3. Если установлен ___git___ – `git clone https://github.com/rendrom/rosreestr2coord.git`. Для проверки выполнить шаги как во втором варианте установки
 8. Для использования графического интерфейса (варианты установки 7.2-7.3)
